@@ -1,0 +1,3 @@
+/home/inkyank-01/Desktop/inkyank dvpn/app/.cxx/Debug/3m6g3zu2/x86/CMakeFiles/tun2socks_jni.dir
+/home/inkyank-01/Desktop/inkyank dvpn/app/.cxx/Debug/3m6g3zu2/x86/CMakeFiles/edit_cache.dir
+/home/inkyank-01/Desktop/inkyank dvpn/app/.cxx/Debug/3m6g3zu2/x86/CMakeFiles/rebuild_cache.dir

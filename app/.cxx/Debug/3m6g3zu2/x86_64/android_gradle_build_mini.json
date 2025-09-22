@@ -1,0 +1,27 @@
+{
+  "buildFiles": [
+    "/home/inkyank-01/Desktop/inkyank dvpn/app/src/main/cpp/CMakeLists.txt"
+  ],
+  "cleanCommandsComponents": [
+    [
+      "/home/inkyank-01/Android/Sdk/cmake/3.22.1/bin/ninja",
+      "-C",
+      "/home/inkyank-01/Desktop/inkyank dvpn/app/.cxx/Debug/3m6g3zu2/x86_64",
+      "clean"
+    ]
+  ],
+  "buildTargetsCommandComponents": [
+    "/home/inkyank-01/Android/Sdk/cmake/3.22.1/bin/ninja",
+    "-C",
+    "/home/inkyank-01/Desktop/inkyank dvpn/app/.cxx/Debug/3m6g3zu2/x86_64",
+    "{LIST_OF_TARGETS_TO_BUILD}"
+  ],
+  "libraries": {
+    "tun2socks_jni::@6890427a1f51a3e7e1df": {
+      "artifactName": "tun2socks_jni",
+      "abi": "x86_64",
+      "output": "/home/inkyank-01/Desktop/inkyank dvpn/app/build/intermediates/cxx/Debug/3m6g3zu2/obj/x86_64/libtun2socks_jni.so",
+      "runtimeFiles": []
+    }
+  }
+}

@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">WireGuardSocksVpn</string>
+    <string name="log_requesting_vpn">Requesting VPN connection...</string>
+    <string name="log_stopping_vpn">Stopping VPN...</string>
+    <string name="log_vpn_permission_granted">VPN permission granted, starting service...</string>
+    <string name="log_vpn_permission_denied">VPN permission denied</string>
+    <string name="btn_stop_vpn">Stop VPN</string>
+    <string name="status_connected">Status: Connected</string>
+    <string name="btn_start_vpn">Start VPN</string>
+    <string name="status_disconnected">Status: Disconnected</string>
+</resources>

@@ -1,0 +1,7 @@
+[
+{
+  "directory": "/home/inkyank-01/Desktop/inkyank dvpn/app/.cxx/Debug/3m6g3zu2/arm64-v8a",
+  "command": "/home/inkyank-01/Android/Sdk/ndk/26.1.10909125/toolchains/llvm/prebuilt/linux-x86_64/bin/clang++ --target=aarch64-none-linux-android24 --sysroot=/home/inkyank-01/Android/Sdk/ndk/26.1.10909125/toolchains/llvm/prebuilt/linux-x86_64/sysroot -DHAVE_TUN2SOCKS=0 -Dtun2socks_jni_EXPORTS -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -DHAVE_TUN2SOCKS=0 -fno-limit-debug-info  -fPIC -o CMakeFiles/tun2socks_jni.dir/tun2socks_jni.cpp.o -c \"/home/inkyank-01/Desktop/inkyank dvpn/app/src/main/cpp/tun2socks_jni.cpp\"",
+  "file": "/home/inkyank-01/Desktop/inkyank dvpn/app/src/main/cpp/tun2socks_jni.cpp"
+}
+]
