@@ -10,13 +10,24 @@
           <theme>@style/Theme.WireGuardSocksVpn</theme>
         </config>
       </layout>
+      <layout url="file://$PROJECT_DIR$/app/src/main/res/layout/activity_settings.xml">
+        <config>
+          <theme>@style/Theme.WireGuardSocksVpn</theme>
+        </config>
+      </layout>
     </layouts>
   </component>
   <component name="AutoImportSettings">
     <option name="autoReloadType" value="NONE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="d4cc11b5-495a-4b7f-a3c0-fc79a93b7017" name="Changes" comment="" />
+    <list default="true" id="d4cc11b5-495a-4b7f-a3c0-fc79a93b7017" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/.cxx/Debug/3m6g3zu2/x86_64/.ninja_log" beforeDir="false" afterPath="$PROJECT_DIR$/app/.cxx/Debug/3m6g3zu2/x86_64/.ninja_log" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/.cxx/Debug/3m6g3zu2/x86_64/configure_fingerprint.bin" beforeDir="false" afterPath="$PROJECT_DIR$/app/.cxx/Debug/3m6g3zu2/x86_64/configure_fingerprint.bin" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/src/main/java/com/example/wireguardsocksvpn/VpnService.kt" beforeDir="false" afterPath="$PROJECT_DIR$/app/src/main/java/com/example/wireguardsocksvpn/VpnService.kt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/outline-go-tun2socks" beforeDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -85,7 +96,7 @@
     "cf.first.check.clang-format": "false",
     "cidr.known.project.marker": "true",
     "com.google.services.firebase.aqiPopupShown": "true",
-    "git-widget-placeholder": "main",
+    "git-widget-placeholder": "feature/tun2socks-embedded-socks-settings",
     "last_opened_file_path": "/home/inkyank-01/Desktop/inkyank dvpn",
     "run.code.analysis.last.selected.profile": "pProject Default",
     "settings.editor.selected.configurable": "preferences.keymap"
@@ -203,12 +214,12 @@
       <map>
         <entry key="com.example.wireguardsocksvpn">
           <value>
-            <CheckInfo lastCheckTimestamp="1758525069432" />
+            <CheckInfo lastCheckTimestamp="1758860048413" />
           </value>
         </entry>
         <entry key="com.example.wireguardsocksvpn.test">
           <value>
-            <CheckInfo lastCheckTimestamp="1758525069439" />
+            <CheckInfo lastCheckTimestamp="1758860048413" />
           </value>
         </entry>
       </map>

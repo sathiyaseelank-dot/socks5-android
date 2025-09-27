@@ -1,3 +1,4 @@
 # ninja log v5
 0	253	1758351164644302791	CMakeFiles/tun2socks_jni.dir/tun2socks_jni.cpp.o	6fc5185aa525d8b8
 253	270	1758351164663573564	/home/inkyank-01/Desktop/inkyank dvpn/app/build/intermediates/cxx/Debug/3m6g3zu2/obj/x86_64/libtun2socks_jni.so	1cb94515e30e8107
+29	256	1758860003623724313	/home/inkyank-01/Desktop/inkyank dvpn/app/build/intermediates/cxx/Debug/3m6g3zu2/obj/x86_64/libtun2socks_jni.so	1cb94515e30e8107

@@ -101,6 +101,11 @@ override fun onStartCommand(intent: Intent?, flags: Int, startId: Int): Int {
 
             // Get the file descriptor using the correct method
             val tunFd = vpnInterface!!.detachFd()
+            try {
+                vpnInterface?.close()
+            } catch (e: IOException) {
+                Log.e(TAG, "Error closing VPN interface after detaching FD: ${e.message}")
+            }
             vpnInterface = null // Null out the reference
 
             // Start embedded SOCKS5 if not running
@@ -120,7 +125,7 @@ override fun onStartCommand(intent: Intent?, flags: Int, startId: Int): Int {
             val started = backend.start(
                 tunFd = tunFd,
                 socksServer = SOCKS_SERVER,
-                socksPort = localSocksPort,
+                socksPort = localSocksPort, // Use the actual ephemeral port
                 isUdpEnabled = true,
                 dnsServers = "8.8.8.8,8.8.4.4",
                 callback = object : com.example.wireguardsocksvpn.tun.Tun2SocksBackend.Callback {
